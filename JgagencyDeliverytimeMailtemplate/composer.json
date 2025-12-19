@@ -1,0 +1,41 @@
+{
+  "name": "jgagency/deliverytime-mailtemplate",
+  "description": "Adds deliveryTime in Mail-Templates",
+  "version": "2.0.0",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "JG Agency"
+    }
+  ],
+  "type": "shopware-platform-plugin",
+  "autoload": {
+    "psr-4": {
+      "Jgagency\\DeliverytimeMailtemplate\\": "src/"
+    }
+  },
+  "require": {
+    "shopware/core": "6.6.*"
+  },
+  "extra": {
+    "shopware-plugin-class": "Jgagency\\DeliverytimeMailtemplate\\JgagencyDeliverytimeMailtemplate",
+    "copyright": "(c) by JG Agency",
+    "label": {
+      "de-DE": "deliveryTime in Mail-Templates",
+      "en-GB": "deliveryTime in Mail-Templates"
+    },
+    "plugin-icon": "src/Resources/config/plugin.png",
+    "description": {
+      "de-DE": "Fügt deliveryTime als Platzhalter in E-Mail Templates hinzu",
+      "en-GB": ""
+    },
+    "manufacturerLink": {
+      "de-DE": "https://jg-agency.de",
+      "en-GB": "https://jg-agency.de"
+    },
+    "supportLink": {
+      "de-DE": "https://jg-agency.de",
+      "en-GB": "https://jg-agency.de"
+    }
+  }
+}
